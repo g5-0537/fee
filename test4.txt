@@ -1,0 +1,68 @@
+1 ---- Describe any three apps you have created in class----
+          
+-> OTT / Netflix Replica App
+
+What is the app?: an entertainment app where users can browse movies and web series.
+
+Why is it used?: for exploring different categories of entertainment content.
+
+What I learned?: about designing user interfaces, navigation, arranging content 
+                and creating responsive web pages.
+
+
+-> Inventory Management App
+
+What is the app?: app used to manage store products, stock, quantity and product details.
+
+Why is it used?: It helps shopkeepers track available stock and manage inventory easily.
+
+What I learned?: about adding, deleting and updating records and managing data.
+
+
+-> Notes App
+
+What is the app?: an app that allows users to create, edit and delete notes.
+
+Why is it used?: helps users save important information, reminders and daily tasks in one place.
+
+What I learned?: about user input, CRUD operations, data storage and creating 
+                interactive applications.
+
+2 ----Routing----
+Keyword: path
+
+Routing is the process of selecting the best path for data to travel
+ from source to destination in a network.
+
+- It connects different networks.
+- It helps transfer data packets.
+- Routers use routing tables to find paths.
+- It can be static or dynamic.
+
+
+3 ----Global State Management----
+Keyword: Sharing
+
+Global state management is a way to store and manage data that can be 
+accessed by different components of an application.
+
+- It allows components to share data.
+- It avoids passing data through multiple components.
+- It makes data management easier.
+- It keeps the application organized.
+
+
+4 ----API----
+Keyword: communication
+
+-API allows two applications to communicate.
+-It helps exchange data between different software systems.
+-It connects the frontend with the backend.
+
+
+5 ----Pagination----
+Keyword: Page-wise data loading
+
+-Pagination divides large data into smaller pages.
+-It makes browsing easier and faster.
+-It reduces loading time and improves user experience.
