@@ -1,0 +1,28 @@
+JS, props,UI, web application, forms, router, component, onSubmit, 
+multipages, react, Zustand, UX, map, filter,onCLick,state,buttons,links,validation,
+CSS, funvtion, global state, nested 
+
+
+Web Application
+UI
+UX
+CSS
+JS
+React
+Component
+Props
+State
+Function
+Buttons
+Links
+onClick
+Forms
+onSubmit
+Validation
+map()
+filter()
+Multipages
+Router
+Nested Routes
+Global State
+Zustand
