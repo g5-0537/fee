@@ -1,0 +1,52 @@
+---Which files are there in notes app?---
+1. app.jsx 
+2. supabaseClient.js 
+3. main.jsx 
+4. home.jsx 
+5. protected.jsx
+6. signin.jsx 
+7. signup.jsx 
+8. useAuthStore.js
+9. notes.jsx 
+10. useNotesStore.js
+11. session.jsx
+
+---What is the need of those files?---
+1. App.jsx: Manages the main application structure and routing.
+2. supabaseClient.js: Connects the application with Supabase.
+3. main.jsx: Entry point of the React application.
+4. home.jsx: Displays the home page of the application.
+5. protected.jsx: Restricts access to authenticated users.
+6. signin.jsx: Allows existing users to log in.
+7. signup.jsx: Allows new users to register.
+8. useAuthStore.js: Manages authentication-related global state.
+9. notes.jsx: Displays and manages user notes.
+10. useNotesStore.js: Manages notes-related global state.
+11. session.jsx: Handles user session information.
+
+---Describe what is written there in each file---
+1. App.jsx: Contains routes and main application components.
+2. supabaseClient.js: Contains Supabase URL, API key and client configuration.
+3. main.jsx: Imports React, App.jsx and CSS files.
+4. home.jsx: Contains the home page layout and navigation.
+5. protected.jsx: Checks login status before allowing access.
+6. signin.jsx: Contains login form and authentication logic.
+7. signup.jsx: Contains registration form and signup logic.
+8. useAuthStore.js: Contains authentication states and related functions.
+9. notes.jsx: Contains UI for creating, viewing and deleting notes.
+10. useNotesStore.js: Contains functions for adding, updating and deleting notes.
+11. session.jsx: Contains session checking and session management logic.
+
+---Describe flow of the system---
+->The application starts from main.jsx.
+->App.jsx loads the main application.
+->Supabase connects through supabaseClient.js.
+->New users register using signup.jsx.
+->Existing users log in using signin.jsx.
+->useAuthStore.js manages authentication state.
+->session.jsx maintains the user session.
+->protected.jsx checks user authentication.
+->Authenticated users access home.jsx.
+->Users open notes.jsx to manage notes.
+->useNotesStore.js manages notes data.
+->Supabase stores and retrieves the notes.
