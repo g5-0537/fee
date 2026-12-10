@@ -1,0 +1,15 @@
+---What is the project?---
+->QueLess is a digital queue management system.
+->It allows customers to join and track queues virtually.
+
+---What is the use of project---
+-> Reduces physical waiting lines.
+-> Saves customers' time.
+-> Helps businesses manage queues efficiently.
+
+---5 functions of project---
+1.User Registration: Customers can sign up and log in
+2.Business Exploration: Search for nearby businesses
+3.Virtual Queue: Join queues remotely and get tokens
+4.Live Tracking: Track queue positions and waiting times
+5.Staff Management: Manage queues and appointments
